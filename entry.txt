@@ -1,0 +1,1 @@
+When a failure returns success, stop trusting the happy path: assert on the side effect, not the status code — the green checkmark is the bug's favourite disguise.
